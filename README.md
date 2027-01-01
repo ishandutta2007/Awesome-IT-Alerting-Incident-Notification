@@ -1,6 +1,6 @@
 # Awesome-IT-Alerting-Incident-Notification
 
-# Top IT Alerting & Incident Notification Ecosystem
+## Top IT Alerting & Incident Notification Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Alert Routing, On-Call Escalation & Self-Hosted Paging Platforms*  

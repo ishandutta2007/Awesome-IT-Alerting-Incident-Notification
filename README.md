@@ -53,22 +53,22 @@ The global IT alerting, on-call, and incident management market is estimated at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Keep](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+- **[Keep](https://github.com/keephq/keep)** [![GitHub_Stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
   **Open-source alerting CLI alternative to Prometheus Alertmanager or Grafana Alerts—for all observability tools** [citation:15]. **Key advantages**: **simple, intuitive GitHub Actions-like syntax**; **declarative alerting** managed and versioned in source control; **alerts from multiple data sources** for added context; **freedom from vendor lock-in** [citation:15]. **Best for**: teams wanting declarative, vendor-neutral alerting across multiple observability tools—accepting that it is an alerting CLI, not a full incident management platform [citation:15].
 
-- **[Prometheus Alertmanager](https://github.com/prometheus/alertmanager)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/alertmanager?style=social&color=white)](https://github.com/prometheus/alertmanager/stargazers)  
+- **[Prometheus Alertmanager](https://github.com/prometheus/alertmanager)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/alertmanager?style=social&color=white)](https://github.com/prometheus/alertmanager/stargazers)  
   **The industry-standard open-source alert router** for Prometheus and compatible monitoring systems—handles deduplication, grouping, silencing, inhibition, and routing to email, Slack, PagerDuty, and webhooks. **Best for**: cloud-native and Kubernetes teams needing battle-tested alert routing without a full on-call scheduling UI.
 
-- **[GoAlert](https://github.com/target/goalert)** [![GitHub stars](https://img.shields.io/github/stars/target/goalert?style=social&color=white)](https://github.com/target/goalert/stargazers)  
+- **[GoAlert](https://github.com/target/goalert)** [![GitHub_Stars](https://img.shields.io/github/stars/target/goalert?style=social&color=white)](https://github.com/target/goalert/stargazers)  
   **Open-source on-call scheduling, automated escalation, and notification platform** built by Target—supports SMS, voice calls, Slack, and webhooks with rotation management and schedules. **Best for**: organizations wanting a self-hosted, enterprise-tested alternative to PagerDuty for on-call paging.
 
-- **[Appwrite's Grafana OnCall Fork](https://github.com/appwrite/grafana-oncall)** [![GitHub stars](https://img.shields.io/github/stars/appwrite/grafana-oncall?style=social&color=white)](https://github.com/appwrite/grafana-oncall/stargazers)  
+- **[Appwrite's Grafana OnCall Fork](https://github.com/appwrite/grafana-oncall)** [![GitHub_Stars](https://img.shields.io/github/stars/appwrite/grafana-oncall?style=social&color=white)](https://github.com/appwrite/grafana-oncall/stargazers)  
   **Fork of archived Grafana OnCall OSS**—maintained by Appwrite for its own use [citation:21]. **What's different**: **Discord integration**, **SMS through MSG91** alongside Twilio, Zvonok, Exotel; runs on **Grafana 13.2, React 19, and Django 5.2 LTS** [citation:21]. **Critical caveats**: **no support and no roadmap**; plugin is **unsigned**; **mobile app does not work** [citation:21]. **Best for**: teams already on Grafana OnCall OSS wanting updated dependencies and Discord integration [citation:21].
 
-- **[PagerLite](https://github.com/pagerlite/laravel)** [![GitHub stars](https://img.shields.io/github/stars/pagerlite/laravel?style=social&color=white)](https://github.com/pagerlite/laravel/stargazers)  
+- **[PagerLite](https://github.com/pagerlite/laravel)** [![GitHub_Stars](https://img.shields.io/github/stars/pagerlite/laravel?style=social&color=white)](https://github.com/pagerlite/laravel/stargazers)  
   **Dead-simple, self-hosted on-call and paging system for Laravel**—"in the spirit of Horizon and Telescope" [citation:19]. **Features**: **drag-and-drop day-based on-call calendar**, **escalation chain** with configurable timeout, **acknowledge & resolve** from dashboard, and **email notifications** [citation:19]. **Best for**: Laravel applications wanting embedded on-call scheduling and escalation without a separate SaaS vendor [citation:19].
 
-- **[Siren](https://github.com/goto/siren)** [![GitHub stars](https://img.shields.io/github/stars/goto/siren?style=social&color=white)](https://github.com/goto/siren/stargazers)  
+- **[Siren](https://github.com/goto/siren)** [![GitHub_Stars](https://img.shields.io/github/stars/goto/siren?style=social&color=white)](https://github.com/goto/siren/stargazers)  
   **Alerting on metrics using Cortex metrics in a DIY configuration**—define templates with Go templates, manage bulk rules via YAML files, with **multi-tenancy** and **receivers** for Slack, PagerDuty, and email [citation:3][citation:27]. **Best for**: teams wanting DIY alerting over Cortex metrics with template reuse and multi-tenancy [citation:3].
 
 - **[reliability-kit](https://pypi.org/project/reliability-kit/)**  

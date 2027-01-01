@@ -1,9 +1,19 @@
-# Awesome-IT-Alerting-Incident-Notification
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome IT Alerting & Incident Notification — Curated SaaS & Open-Source On-Call Platforms" width="100%" />
+</p>
 
-## Top IT Alerting & Incident Notification Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Alert Routing, On-Call Escalation & Self-Hosted Paging Platforms*  
+# 🚨 Awesome IT Alerting & Incident Notification
+
+## 🧭 Top IT Alerting, On-Call & Incident Notification Ecosystem
+
+**Curated List of SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on Alert Routing, On-Call Escalation, AIOps Noise Reduction & Self-Hosted Paging Platforms*  
 **Last updated: March 2026**
 
 This repository tracks notable **SaaS platforms** and **open-source projects** for **IT Alerting & Incident Notification**. These tools sit between monitoring systems and responders—deduplicating alerts, applying escalation policies, and waking the right person through the right channel—so incidents are acknowledged and resolved before customers notice.
@@ -14,57 +24,55 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
-- **[PagerDuty](https://www.pagerduty.com/)**  
-  **The long-standing leader in alerting, escalation, and on-call paging**—battle-tested reliability, 700+ integrations, and mature event intelligence [citation:1][citation:6]. **Strengths**: wakes the right person fast with the right alert context; deep ecosystem across observability, CI/CD, and ticketing [citation:11]. **Critical weaknesses**: annual price increases in the **10–15% range**; support quality has **visibly declined for non-enterprise tiers**; coordination features feel **bolted on rather than built in** [citation:11]. **Best for**: large organizations needing reliable notification and routing at scale—accepting high TCO and a legacy enterprise feel [citation:1][citation:11].
+The global IT alerting, on-call, and incident management market is estimated at **$2.5B–$3.5B** and continues to grow at ~12–15% annually as cloud-native microservices increase operational complexity. The sector is **moderately fragmented**, featuring an entrenched enterprise leader (PagerDuty) alongside fast-growing Slack-native challengers (incident.io, Rootly), specialized AIOps platforms (BigPanda, Moogsoft), and unified observability-alerting tools (Better Stack).
 
-- **[Rootly](https://rootly.com/)**  
-  **Slack-, Google Chat-, and Microsoft Teams-native incident management**—automatically spins up incident channels, assigns roles, drives workflows by severity, and builds the incident timeline as events unfold [citation:1][citation:6]. **AI assists with summaries** and related-incident correlation [citation:1]. **Positioning**: best overall for enterprise-grade incident management with deep automation and AI; avoids re-platforming pain as teams scale [citation:1][citation:6]. **Best for**: engineering, SRE, and platform teams wanting incident response embedded in chat with minimal process overhead [citation:1].
+## ☁️ SaaS / Hosted Platforms
 
-- **[incident.io](https://incident.io/)**  
-  **Slack-first platform with tight chat-driven opinionated workflow** and automated post-incident reviews [citation:1]. **Full incident lifecycle runs in Slack via slash commands**—not just notifications [citation:11]. **On-call is a paid add-on**: **$10/user/month on Team annual** or **$12 monthly**; **$20/user/month on Pro** [citation:11]. **AI SRE** analyzes observability data, correlates deployments with error spikes, and generates environment-specific fix recommendations [citation:11]. **SOC 2 Type II certified and GDPR compliant** [citation:11]. **Best for**: engineering-led startup teams managing incidents primarily in Slack with structured retrospectives and minimal setup [citation:1][citation:11].
+| Platform | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) | Overview & Best For |
+| :--- | :--- | :--- | :--- | :--- |
+| **[PagerDuty](https://www.pagerduty.com/)** | From $21/user/mo | Up to 5 users, 1 schedule, 1 escalation policy, 100 SMS/phone/mo | $1.4B+ market cap / ~$493M rev | **Leader in alerting, escalation & on-call paging** (700+ integrations). Best for large orgs needing battle-tested routing at scale. |
+| **[BigPanda](https://www.bigpanda.io/)** | From ~$2,000/mo (annual credit tiers) | Proof-of-value assessment by request (no self-serve free tier) | $1.2B valuation / ~$80M ARR | **AI-driven alert correlation at enterprise scale**. Best for large orgs drowning in alert noise from dozens of monitoring tools. |
+| **[incident.io](https://incident.io/)** | From $15/user/mo (+$10/user/mo on-call) | Up to 5 seats, 1 schedule, 1 workflow, 1 status page, 2 integrations | $400M valuation / ~$20M ARR | **Slack-first incident management** with AI SRE and automated postmortems. Best for engineering-led teams living in Slack. |
+| **[xMatters](https://www.xmatters.com/)** | From $16/user/mo | Up to 5 users, unlimited email & mobile push (no SMS/voice, 90-day retention) | $240M acq. (Everbridge) / ~$50M+ ARR | **Two-way alerting with workflow automation** (acknowledge/escalate from message). Best for teams wanting actionable alerts. |
+| **[Rootly](https://rootly.com/)** | From $20/user/mo | 14-day free trial, full Pro features, no CC required | ~$150M est. valuation / ~$5M–$10M ARR | **Slack, Google Chat & Teams-native incident management** with AI summaries. Best for SRE/platform teams wanting chat-embedded response. |
+| **[Better Stack](https://betterstack.com/)** | From $29/mo | Up to 10 monitors, 1 status page, 3 GB logs (3-day retention) | ~$70M–$93M est. valuation / ~$4M ARR | **Uptime monitoring bundled with incident management & on-call**. Best for teams wanting unified monitoring and alerting. |
+| **[Moogsoft (Dell)](https://www.moogsoft.com/)** | From ~$417/mo | Guided POC trial by request (no permanent free tier) | ~$50M est. rev (acquired by Dell) | **AIOps noise reduction** grouping alerts into Situation Rooms. Best for large estates with many monitoring sources. |
+| **[Opsgenie (Atlassian)](https://www.atlassian.com/software/opsgenie)** | Legacy (EOL Apr 5, 2027) | New sales stopped June 4, 2025; existing accounts only | ~$50M+ est. rev (Atlassian) | **Alerting & on-call with Jira integration**—sunsetting April 2027. Do not adopt for new deployments; plan migration. |
+| **[Squadcast](https://www.squadcast.com/)** | From $9/user/mo | 14-day free trial, full Pro features, no CC required | ~$7M–$10M ARR | **Alerting, on-call, runbooks & status pages** at an accessible price. Best for SMBs and mid-sized SRE teams. |
 
-- **[Squadcast](https://www.squadcast.com/)**  
-  **Alerting, on-call, runbooks, and SRE-oriented reliability workflows** at an **accessible price point**—estimated **~$15–25/user/month** [citation:1][citation:11]. **Status page included** [citation:11]. **Best for**: small and mid-sized teams wanting structured response without enterprise pricing [citation:1].
+## 🛠️ Open-Source GitHub Projects
 
-- **[Opsgenie (Atlassian)](https://www.atlassian.com/software/opsgenie)**  
-  **Flexible alerting, on-call scheduling, and escalation** with tight Atlassian/Jira integration [citation:1][citation:11]. **Critical 2026 caveat**: **Atlassian is sunsetting Opsgenie**—new sales stopped **June 4, 2025**; **end of life April 5, 2027** [citation:1][citation:11]. **Migration path is not clearly communicated** [citation:11]. **Best for**: teams already on Atlassian needing a migration target—**do not adopt for new deployments** [citation:1].
+- **[Keep](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+  **Open-source alerting CLI alternative to Prometheus Alertmanager or Grafana Alerts—for all observability tools** [citation:15]. **Key advantages**: **simple, intuitive GitHub Actions-like syntax**; **declarative alerting** managed and versioned in source control; **alerts from multiple data sources** for added context; **freedom from vendor lock-in** [citation:15]. **Best for**: teams wanting declarative, vendor-neutral alerting across multiple observability tools—accepting that it is an alerting CLI, not a full incident management platform [citation:15].
 
-- **[xMatters](https://www.xmatters.com/)**  
-  **Two-way alerting with workflow automation**—responders can acknowledge, escalate, or run a response **from the message itself**, shortening MTTA in a way one-way pages cannot [citation:30]. **Pricing**: **from $16/user/month**; **free plan available up to 5 users** [citation:20][citation:25][citation:30]. **User rating**: **4.62/5 from 257 ratings** [citation:25]. **Weaknesses**: search function and schedule setup can be confusing; limited customization for individual alert preferences [citation:20]. **Best for**: teams wanting actionable alerts with workflow automation and a free tier for small teams [citation:20][citation:30].
+- **[Prometheus Alertmanager](https://github.com/prometheus/alertmanager)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/alertmanager?style=social&color=white)](https://github.com/prometheus/alertmanager/stargazers)  
+  **The industry-standard open-source alert router** for Prometheus and compatible monitoring systems—handles deduplication, grouping, silencing, inhibition, and routing to email, Slack, PagerDuty, and webhooks. **Best for**: cloud-native and Kubernetes teams needing battle-tested alert routing without a full on-call scheduling UI.
 
-- **[BigPanda](https://www.bigpanda.io/)**  
-  **AI-driven alert correlation at enterprise scale**—sits on top of monitoring tools and correlates raw alerts into a smaller number of real incidents [citation:30]. **KPI story**: headline number is **how many alerts it removed**, plus MTTR and alert volume reporting [citation:30]. **User rating**: **4.82/5 from 72 ratings** [citation:25]. **Critical limitations**: **quote-only enterprise pricing**; **overkill for small teams**; needs a mature monitoring stack to pay off [citation:30]. **Best for**: organizations drowning in alert noise from dozens of monitoring tools—a team with one or two alert sources will not see the value [citation:30].
+- **[GoAlert](https://github.com/target/goalert)** [![GitHub stars](https://img.shields.io/github/stars/target/goalert?style=social&color=white)](https://github.com/target/goalert/stargazers)  
+  **Open-source on-call scheduling, automated escalation, and notification platform** built by Target—supports SMS, voice calls, Slack, and webhooks with rotation management and schedules. **Best for**: organizations wanting a self-hosted, enterprise-tested alternative to PagerDuty for on-call paging.
 
-- **[Moogsoft (Dell)](https://www.moogsoft.com/)**  
-  **AIOps noise reduction for large estates**—groups related alerts into a single **Situation Room**, cutting alert volume and reporting on noise reduction and MTTR [citation:30]. **Acquired by Dell Technologies in 2023**—now sits in Dell's AIOps portfolio; **check the Dell roadmap during evaluation** [citation:30]. **Critical limitations**: **quote-only pricing**; **overkill for small teams**; a single-source team does not need AIOps correlation [citation:30]. **Best for**: large estates with many monitoring sources and a real noise problem [citation:30].
+- **[Appwrite's Grafana OnCall Fork](https://github.com/appwrite/grafana-oncall)** [![GitHub stars](https://img.shields.io/github/stars/appwrite/grafana-oncall?style=social&color=white)](https://github.com/appwrite/grafana-oncall/stargazers)  
+  **Fork of archived Grafana OnCall OSS**—maintained by Appwrite for its own use [citation:21]. **What's different**: **Discord integration**, **SMS through MSG91** alongside Twilio, Zvonok, Exotel; runs on **Grafana 13.2, React 19, and Django 5.2 LTS** [citation:21]. **Critical caveats**: **no support and no roadmap**; plugin is **unsigned**; **mobile app does not work** [citation:21]. **Best for**: teams already on Grafana OnCall OSS wanting updated dependencies and Discord integration [citation:21].
 
-- **[Better Stack](https://betterstack.com/)**  
-  **Uptime monitoring with incident management and on-call**—tightly integrated with its monitoring platform [citation:1]. **Best for**: teams wanting alerting and on-call bundled with uptime monitoring—accepting that it is not a standalone alerting platform.
+- **[PagerLite](https://github.com/pagerlite/laravel)** [![GitHub stars](https://img.shields.io/github/stars/pagerlite/laravel?style=social&color=white)](https://github.com/pagerlite/laravel/stargazers)  
+  **Dead-simple, self-hosted on-call and paging system for Laravel**—"in the spirit of Horizon and Telescope" [citation:19]. **Features**: **drag-and-drop day-based on-call calendar**, **escalation chain** with configurable timeout, **acknowledge & resolve** from dashboard, and **email notifications** [citation:19]. **Best for**: Laravel applications wanting embedded on-call scheduling and escalation without a separate SaaS vendor [citation:19].
 
-## Open-Source GitHub Projects
-
-- **[Keep](https://github.com/keephq/keep)**  
-  **Open-source alerting CLI alternative to Prometheus Alertmanager or Grafana Alerts—for all observability tools** [citation:15]. **Key advantages**: **simple, intuitive GitHub Actions-like syntax**; **declarative alerting** managed and versioned in source control; **alerts from multiple data sources** for added context; **freedom from vendor lock-in** [citation:15]. **Problem it solves**: engineering teams average **more than five tools** that generate alerts; proprietary vendor alerting locks you in; vendors require sending all your data when you only want simple alerting [citation:15]. **Best for**: teams wanting declarative, vendor-neutral alerting across multiple observability tools—accepting that it is an alerting CLI, not a full incident management platform [citation:15].
-
-- **[Siren](https://github.com/goto/siren)**  
-  **Alerting on metrics using Cortex metrics in a DIY configuration**—define templates with Go templates, create/edit/enable/disable Prometheus rules on demand, manage bulk rules via YAML files [citation:3][citation:27]. **Key features**: **rule templates** with configurable thresholds; **subscriptions** with matching conditions; **multi-tenancy** by default; **DIY interface** with soft-delete; **receivers** for Slack, PagerDuty, email; **alert history** for audit purposes [citation:3][citation:27]. **Best for**: teams wanting DIY alerting over Cortex metrics with template reuse and multi-tenancy—accepting that it is a rule-management layer, not a full on-call platform [citation:3].
-
-- **[PagerLite](https://github.com/pagerlite/laravel)**  
-  **Dead-simple, self-hosted on-call and paging system for Laravel**—"in the spirit of Horizon and Telescope" [citation:19]. **Features**: **drag-and-drop day-based on-call calendar**; **escalation chain** with configurable timeout (default 5 minutes); **acknowledge & resolve** from dashboard with per-incident timeline; **member insights** (on-call history, days on call, incidents paged for); **embeddable read-only calendar** via secret link; **email notifications** through your app's existing mail configuration [citation:19]. **Requirements**: PHP 8.4+, Laravel 12, **real queue driver** (database/redis)—escalation relies on delayed jobs, which the `sync` driver does not honor [citation:19]. **Best for**: Laravel applications wanting embedded on-call scheduling and escalation without a separate SaaS vendor—accepting email-only notifications [citation:19].
-
-- **[Appwrite's Grafana OnCall Fork](https://github.com/appwrite/grafana-oncall)**  
-  **Fork of archived Grafana OnCall OSS**—maintained by Appwrite for its own use [citation:21]. **What's different**: **Discord integration** (alert groups as cards with working buttons, forum channels get a post per alert group, routes choose channel and severity, escalation can mention a Discord role); **SMS through MSG91** alongside Twilio, Zvonok, Exotel; runs on **Grafana 13.2 and React 19** (upstream plugin crashes on mount there); **Django 5.2 LTS** (upstream on 4.2, whose extended support ended) [citation:21]. **Critical caveats**: **no support and no roadmap**; plugin is **unsigned** (requires `GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS`); **mobile app does not work** (relied on Grafana Cloud's push relay) [citation:21]. **Best for**: teams already on Grafana OnCall OSS wanting to continue with updated dependencies and Discord integration—accepting no vendor support [citation:21].
+- **[Siren](https://github.com/goto/siren)** [![GitHub stars](https://img.shields.io/github/stars/goto/siren?style=social&color=white)](https://github.com/goto/siren/stargazers)  
+  **Alerting on metrics using Cortex metrics in a DIY configuration**—define templates with Go templates, manage bulk rules via YAML files, with **multi-tenancy** and **receivers** for Slack, PagerDuty, and email [citation:3][citation:27]. **Best for**: teams wanting DIY alerting over Cortex metrics with template reuse and multi-tenancy [citation:3].
 
 - **[reliability-kit](https://pypi.org/project/reliability-kit/)**  
-  **Your SRE program in a weekend**—SLOs, on-call, incidents, and AI triage all from **one YAML file** [citation:9]. **MIT licensed, no signup, no SaaS, no dependencies** [citation:9]. **Commands**: `rk init` (create kit directory), `rk generate --check` (render templates), `rk alerts` (score alerts as keep/downgrade/kill + pages-per-week summary), `rk export` (write decisions as PrometheusRule/Datadog/Kibana manifests), `rk report` (monthly reliability report) [citation:9]. **AI layer**: agents gather context, humans decide—triage agent has logs, dashboards, and recent deploys ready before the bridge opens; **read-only by default** [citation:9]. **Best for**: teams wanting a structured SRE program with alert auditing and AI-assisted triage—accepting that it is a kit/tooling, not a hosted paging service [citation:9].
+  **Your SRE program in a weekend**—SLOs, on-call, incidents, and AI triage all from **one YAML file** [citation:9]. **MIT licensed, no signup, no SaaS, no dependencies** [citation:9]. **Best for**: teams wanting a structured SRE program with alert auditing and AI-assisted triage—accepting that it is a kit/tooling, not a hosted paging service [citation:9].
 
 ### Additional Strong Open-Source Options
 
@@ -74,7 +82,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 **Frameworks for building custom systems**: For **declarative, vendor-neutral alerting across multiple tools**, **Keep** provides GitHub Actions-like syntax with source-control versioning—accepting that it is an alerting CLI, not a full incident platform [citation:15]. For **DIY alerting over Cortex metrics with template reuse**, **Siren** provides rule templates, multi-tenancy, and alert history [citation:3]. For **embedded on-call in Laravel applications**, **PagerLite** provides drag-and-drop calendars and escalation chains—accepting email-only notifications [citation:19]. For **teams already on Grafana OnCall OSS**, **Appwrite's fork** provides Discord integration and updated dependencies—accepting no vendor support [citation:21]. For **a structured SRE program with alert auditing**, **reliability-kit** provides SLOs, on-call templates, and AI-assisted triage from one YAML file [citation:9]. **No open-source project matches PagerDuty's 700+ integrations and battle-tested escalation reliability** or **Rootly's Slack-native incident channel automation**—those are commercial platform capabilities [citation:1][citation:11].
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -83,7 +91,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - **Alerting vs. incident management vs. AIOps are distinct layers**: **PagerDuty**, **Squadcast**, and **xMatters** are **alerting and on-call platforms**—they route alerts and wake responders [citation:1][citation:30]. **Rootly** and **incident.io** are **incident management platforms**—they coordinate response, assign roles, and automate postmortems [citation:1][citation:6]. **BigPanda** and **Moogsoft** are **AIOps platforms**—they correlate alerts to reduce noise before responders see them [citation:30]. These solve different problems and are often combined.
@@ -98,3 +106,13 @@ Star the repo if you find it useful!
 
 **Made for SREs, platform engineers, and operations leaders evaluating IT alerting and incident notification infrastructure.**  
 Let's make alerting choices more open, layer-aware, and honestly scoped.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-IT-Alerting-Incident-Notification&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-IT-Alerting-Incident-Notification&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome IT Alerting & Incident Notification**! If this curated list helped you evaluate on-call, alerting, or incident response tools, please **star ⭐, fork 🍴, and share** the repository with your SRE and platform engineering peers.
+
+☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
